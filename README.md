@@ -1,4 +1,4 @@
-## Technologist. Rollerblader.
+## Creative technologist. Rollerblader.
 
 I’m Nazrul 👋 
 
