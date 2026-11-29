@@ -1,4 +1,4 @@
-## Cloud architect. Open Source enthusiast. Rollerblader.
+## Technologist. Rollerblader.
 
 I’m Nazrul 👋 
 
